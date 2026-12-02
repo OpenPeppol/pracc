@@ -1,4 +1,4 @@
-= Changelog for April release 2026
+= Changelog for December release 2026
 
 == New Profiles
 
@@ -15,7 +15,7 @@
 
 === P035 - New Profile Pre-Award Catalogue 1.0 - Business Requirements Update
 
-Initial draft of Peppol profile for Pre-Award Catalogue was never published in the Peppol network: https://docs.peppol.eu/pracc/catalogue/1.0/. Revised version has been published in April release 2026.
+Initial draft of Peppol profile for Pre-Award Catalogue was never published in the Peppol network: https://docs.peppol.eu/pracc/catalogue/1.0/. Revised version has been published in December release 2026.
 
 * New P35 - Pre-Award Catalogue (Version 1.0) profile  with business process type identifier "urn:fdc:peppol.eu:prac:bis:p035:1.0"
 * New T035 Pre-Award Catalogue Request (Version 1.0) transaction with specification identification "urn:fdc:peppol.eu:prac:trns:t035:1.0"

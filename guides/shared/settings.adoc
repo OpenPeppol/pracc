@@ -1,4 +1,4 @@
-:version: Release April 2026
+:version: Release December 2026
 :lang: en
 :doctype: book
 :icons: font
